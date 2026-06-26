@@ -1,12 +1,12 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" height="30px" width="30px"> I'm Roberto Garza</h1>
 <h3 align="center">Data Analyst | Business Intelligence Enthusiast | Geophysical Engineer</h3>
-
+<!--
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=robibgeophy">
     <img src="https://komarev.com/ghpvc/?username=robibgeophy&label=Profile%20views&color=00FFFF&style=flat-square" alt="robibgeophy's profile views" />
   </a>
 </p>
-
+-->
 
 ## 📌 About Me
 - 🔭 I'm currently working on my personal portfolio hosted on GitHub
