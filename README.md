@@ -1,84 +1,61 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" height="30px" width="30px"> I'm Roberto Garza</h1>
-<h3 align="center">Data Analyst | Business Intelligence Enthusiast | Geophysical Engineer</h3>
-<!--
+<h1 align="center">Hola 👋 soy Roberto Garza</h1>
+<h3 align="center">Ingeniero Geofísico · Especialista GIS · Analista de Datos</h3>
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=robibgeophy">
-    <img src="https://komarev.com/ghpvc/?username=robibgeophy&label=Profile%20views&color=00FFFF&style=flat-square" alt="robibgeophy's profile views" />
-  </a>
-</p>
--->
-
-## 📌 About Me
-- 🔭 I'm currently working on my personal portfolio hosted on GitHub
-- 🌱 I'm currently learning JavaScript and React
-- 🤝 I'm looking to collaborate on frontend development for startup websites
-- 💬 Ask me about RStudio
-- ⚡ Fun fact: Dancing cumbia and salsa is just as exciting as coding
-
-
-## 🧠 My Focus Areas
-- Data Analysis
-- Process Automation
-- Business Intelligence
-- Data Visualization
-- Reporting & Dashboards
-- Inventory & Business Analytics
-
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/robibgeophy">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=robibgeophy&cache_seconds=7200&layout=compact&theme=nightowl&border_radius=10" alt="robibgeophy's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=robibgeophy&theme=nightowl&hide_border=true&cache_seconds=86400" alt="robibgeophy's GitHub Streak" width="49%" />
+  Convierto datos con componente espacial en mapas, análisis y herramientas que ayudan a tomar decisiones.<br>
+  Monterrey, N.L., México 📍
 </p>
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=robibgeophy&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Roberto Garza's GitHub Trophies" />
+  <a href="https://robibgeophy.github.io/Portfolio"><img src="https://img.shields.io/badge/Portafolio-robibgeophy.github.io-00FFFF?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portafolio"/></a>&nbsp;
+  <a href="https://linkedin.com/in/robgarzageo/"><img src="https://img.shields.io/badge/LinkedIn-robgarzageo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
+  <a href="mailto:roberto.garza.geophy@gmail.com"><img src="https://img.shields.io/badge/Correo-roberto.garza.geophy@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"/></a>
 </p>
+---
+📌 Sobre mí
+🌎 Ingeniero Geofísico por la UANL (2017–2022), con base sólida en datos geoespaciales y análisis cuantitativo.
+💼 Analista de Operaciones y Datos en Soriana Corporativo (desde julio 2026), donde trabajo la visualización y análisis de cobertura de tiendas a nivel nacional.
+🗺️ Trabajo a diario con QGIS y RStudio para análisis espacial, cartografía y automatización de mapas.
+🌱 Desarrollando herramientas de mapas web con JavaScript y Leaflet.
+💬 Pregúntame sobre: SIG, mapas en R, códigos postales de México, visualización de coberturas.
+⚡ Dato curioso: bailar cumbia y salsa es tan emocionante como programar.
+🧭 Áreas de especialidad
+Análisis espacial y geoprocesamiento (QGIS, R)
+Cartografía temática y visualización de coberturas
+Gestión y preparación de shapefiles y capas geográficas (reproyección, limpieza, integración)
+Automatización de procesos y reportes
+Mapas web interactivos (Leaflet, GitHub Pages)
+Análisis de datos y Business Intelligence
+🚀 Proyectos destacados
+Proyecto	Descripción	Tecnologías
+Mapas de códigos postales a nivel nacional	Mapas de México por código postal para visualizar la cobertura de tiendas en Soriana; aceleró de forma notable el proceso de visualización.	R, RStudio
+Contribución a `mxmaps`	Pull request (#18) al paquete de R de Diego Valle con opciones de color y barra de escala para mapas de México.	R
+Visor web de códigos postales (en desarrollo)	Herramienta con Leaflet que grafica los códigos postales de México según la vista del mapa, a partir de shapefiles de todos los estados.	JavaScript, Leaflet, HTML/CSS
+Portafolio web	Sitio personal con proyectos de SIG, Excel, SQL, RStudio y Python.	HTML, CSS, JavaScript
+> 💡 Más proyectos y capturas de mapas en mi [portafolio](https://robibgeophy.github.io/Portfolio) y en mi [LinkedIn](https://linkedin.com/in/robgarzageo/).
+🛠️ Herramientas
+SIG y análisis espacial
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
+Programación y desarrollo web
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+Datos y BI
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+Control de versiones y herramientas
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+📊 Actividad en GitHub
 <p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=robibgeophy&theme=nightowl&radius=10" alt="robibgeophy's Activity Graph" />
+  <img src="https://streak-stats.demolab.com/?user=robibgeophy&theme=nightowl&hide_border=true&cache_seconds=86400" alt="Racha de contribuciones de robibgeophy" width="70%" />
 </p>
-
-
-## 🛠️ Languages & Tools
-
-<h3 align="center">Programming Languages</h3>
+---
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />
-
+  🤝 Abierto a colaborar en proyectos SIG, cartografía y desarrollo de mapas web.<br>
+  ¿Hablamos? <a href="mailto:roberto.garza.geophy@gmail.com">roberto.garza.geophy@gmail.com</a>
 </p>
-
-<h3 align="center">Frontend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />
-
-</p>
-
-<h3 align="center">Database</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />
-
-</p>
-
-<h3 align="center">Tools</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />
-
-</p>
-
-<p align="center">
-  <a href="https://github.com/robibgeophy">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=robibgeophy&langs_count=8&layout=compact&theme=nightowl&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
-
-## 🔗 Connect with Me
-<p align="center">
-  <a href="www.linkedin.com/in/robgarzageo"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Roberto Garza's LinkedIn"/></a>&nbsp;&nbsp;
-  <a href="mailto:roberto.garza.geophy@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Roberto Garza's Email"/></a>
-</p>
-
-<p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
-
