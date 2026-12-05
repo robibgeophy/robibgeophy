@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://robibgeophy.github.io/Portfolio"><img src="https://img.shields.io/badge/Portafolio-robibgeophy.github.io-00FFFF?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portafolio"/></a>&nbsp;
+  <a href="https://robibgeophy.github.io/Portafolio---Especialista-GIS/"><img src="https://img.shields.io/badge/Portafolio-robibgeophy.github.io-00FFFF?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portafolio"/></a>&nbsp;
   <a href="https://linkedin.com/in/robgarzageo/"><img src="https://img.shields.io/badge/LinkedIn-robgarzageo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
   <a href="mailto:roberto.garza.geophy@gmail.com"><img src="https://img.shields.io/badge/Correo-roberto.garza.geophy@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"/></a>
 </p>
@@ -14,12 +14,11 @@
 ---
 
 ## 📌 Sobre mí
-- 🌎 Ingeniero Geofísico por la **UANL** (2017–2022), con base sólida en datos geoespaciales y análisis cuantitativo.
-- 💼 Analista de Operaciones y Datos en **Soriana Corporativo** (desde julio 2026), donde trabajo la visualización y análisis de cobertura de tiendas a nivel nacional.
-- 🗺️ Trabajo a diario con **QGIS** y **RStudio** para análisis espacial, cartografía y automatización de mapas.
+- 🌎 Ingeniero Geofísico por la **UANL** (2017–2022), con base sólida en datos geoespaciales, análisis cuantitativo y programación.
+- 🗺️ Trabajo con **QGIS** y **RStudio** para análisis espacial, cartografía y automatización de mapas.
 - 🌱 Desarrollando herramientas de mapas web con **JavaScript y Leaflet**.
 - 💬 Pregúntame sobre: SIG, mapas en R, códigos postales de México, visualización de coberturas.
-- ⚡ Dato curioso: bailar cumbia y salsa es tan emocionante como programar.
+- ⚡ Dato curioso: programar es igual de retador que bailar cumbia o salsa.
 
 ## 🧭 Áreas de especialidad
 - Análisis espacial y geoprocesamiento (QGIS, R)
@@ -27,18 +26,18 @@
 - Gestión y preparación de shapefiles y capas geográficas (reproyección, limpieza, integración)
 - Automatización de procesos y reportes
 - Mapas web interactivos (Leaflet, GitHub Pages)
-- Análisis de datos y Business Intelligence
+- Análisis de datos (RStudio)
 
 ## 🚀 Proyectos destacados
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| **Mapas de códigos postales a nivel nacional** | Mapas de México por código postal para visualizar la cobertura de tiendas en Soriana; aceleró de forma notable el proceso de visualización. | R, RStudio |
+| **Mapas de códigos postales a nivel nacional** | Automatización de mapas de México por código postal que aceleró de forma notable el proceso de visualización. | R, RStudio |
 | **Contribución a `mxmaps`** | Pull request ([#18](https://github.com/diegovalle/mxmaps/pull/18)) al paquete de R de Diego Valle con opciones de color y barra de escala para mapas de México. | R |
 | **Visor web de códigos postales** *(en desarrollo)* | Herramienta con Leaflet que grafica los códigos postales de México según la vista del mapa, a partir de shapefiles de todos los estados. | JavaScript, Leaflet, HTML/CSS |
-| **[Portafolio web](https://robibgeophy.github.io/Portfolio)** | Sitio personal con proyectos de SIG, Excel, SQL, RStudio y Python. | HTML, CSS, JavaScript |
+| **[Portafolio web](https://robibgeophy.github.io/Portafolio---Especialista-GIS/)** | Sitio personal con proyectos de SIG, Excel, SQL, RStudio y Python. | HTML, CSS, JavaScript |
 
-> 💡 Más proyectos y capturas de mapas en mi [portafolio](https://robibgeophy.github.io/Portfolio) y en mi [LinkedIn](https://linkedin.com/in/robgarzageo/).
+> 💡 Más proyectos y capturas de mapas en mi [portafolio](https://robibgeophy.github.io/Portafolio---Especialista-GIS/) y en mi [LinkedIn](https://linkedin.com/in/robgarzageo/).
 
 ## 🛠️ Herramientas
 
