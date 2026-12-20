@@ -34,7 +34,7 @@
 |---|---|---|
 | **Mapas de códigos postales a nivel nacional** | Automatización de mapas de México por código postal que aceleró de forma notable el proceso de visualización. | R, RStudio |
 | **Contribución a `mxmaps`** | Pull request ([#18](https://github.com/diegovalle/mxmaps/pull/18)) al paquete de R de Diego Valle con opciones de color y barra de escala para mapas de México. | R |
-| **Visor web de códigos postales** *(en desarrollo)* | Herramienta con Leaflet que grafica los códigos postales de México según la vista del mapa, a partir de shapefiles de todos los estados. | JavaScript, Leaflet, HTML/CSS |
+| **[Visor web de códigos postales]([en desarrollo](https://robibgeophy.github.io/MEX-Codigos-Postales/))** | Herramienta con Leaflet que grafica los códigos postales de México según la vista del mapa, a partir de shapefiles de todos los estados. | JavaScript, Leaflet, HTML/CSS |
 | **[Portafolio web](https://robibgeophy.github.io/Portafolio---Especialista-GIS/)** | Sitio personal con proyectos de SIG, Excel, SQL, RStudio y Python. | HTML, CSS, JavaScript |
 
 > 💡 Más proyectos y capturas de mapas en mi [portafolio](https://robibgeophy.github.io/Portafolio---Especialista-GIS/) y en mi [LinkedIn](https://linkedin.com/in/robgarzageo/).
